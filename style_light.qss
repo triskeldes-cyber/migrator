@@ -1,0 +1,170 @@
+/* === Chatwoot Migrator - WhatsApp Light Theme v2 === */
+
+/* Ventana principal */
+QMainWindow {
+    background-color: #ECE5DD;              /* fondo principal tipo chat */
+    border: 1px solid #DADADA;
+    color: #1C1E21;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+
+/* Barra lateral */
+QFrame#sidebar {
+    background-color: #F5F5F5;              /* panel tipo lista de chats */
+    border-right: 1px solid #D1D5DB;
+}
+
+/* Botones de navegación */
+QPushButton#navButton {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 10px 16px;
+    color: #1C1E21;
+    border-radius: 8px;
+    font-weight: 500;
+}
+QPushButton#navButton:hover {
+    background-color: rgba(37,211,102,0.15); /* verde suave hover */
+    color: #128C7E;
+}
+QPushButton#navButton:checked {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #25D366, stop:1 #128C7E);
+    color: white;
+}
+
+/* Botones generales */
+QPushButton {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #25D366, stop:1 #128C7E);
+    color: white;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 600;
+    border: none;
+}
+QPushButton:hover {
+    background: #20BD5F;
+}
+QPushButton:disabled {
+    background-color: #D1D5DB;
+    color: #94A3B8;
+}
+
+/* Entradas de texto */
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox {
+    background-color: white;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    padding: 6px;
+    color: #1C1E21;
+    selection-background-color: #25D366;
+    selection-color: white;
+}
+QLabel {
+    color: #1C1E21;
+    font-weight: 500;
+}
+
+/* GroupBox */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 8px;
+}
+
+/* ProgressBar */
+QProgressBar {
+    background-color: #E5E7EB;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    text-align: center;
+    color: #1C1E21;
+}
+QProgressBar::chunk {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #25D366, stop:1 #128C7E);
+    border-radius: 8px;
+}
+
+/* Logs */
+QTextEdit#logBox {
+    background-color: #FAFAFA;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    color: #1C1E21;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+}
+QScrollBar::handle:vertical {
+    background-color: #C8D0C5;
+    border-radius: 5px;
+}
+QScrollBar::handle:vertical:hover {
+    background-color: #A9B9A7;
+}
+
+/* Barra de título */
+QFrame#titleBar {
+    border-radius: 6px;
+    background: transparent;
+    /* background-color: #F5F5F5;
+    border-bottom: 1px solid #D1D5DB; */
+}
+QPushButton#titleButton {
+    background: transparent;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+}
+QPushButton#titleButton:hover {
+    background-color: rgba(0,0,0,0.05);
+}
+QPushButton#titleButton:pressed {
+    background-color: rgba(0,0,0,0.1);
+}
+QPushButton#titleButton[text="×"]:hover {
+    background-color: #E74C3C;
+    color: white;
+}
+
+/* Títulos de los grupos */
+QGroupBox::title {
+    color: #128C7E;             /* verde principal de WhatsApp */
+    font-weight: 600;
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding-top: 7px; 
+    padding-left: 10px;
+}
+QGroupBox {
+    margin-top: 5px;       /* agrega espacio entre borde y título */
+}
+/* === Checkboxes === */
+QCheckBox {
+    color: #1C1E21;                    /* texto oscuro legible */
+    font-weight: 500;
+    spacing: 6px;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #128C7E;         /* borde verde suave */
+    background: white;
+}
+QCheckBox::indicator:checked {
+    background-color: #25D366;         /* verde WhatsApp */
+    image: url("assets/icons/checkmark.svg");                    /* elimina check nativo */
+}
+

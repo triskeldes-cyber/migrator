@@ -1,0 +1,131 @@
+/* === WhatsApp Dark Theme === */
+QMainWindow {
+    background-color: #111B21;
+    border: 1px solid #2A3942;
+    color: #E9EDEF;
+    font-family: "Segoe UI";
+    font-size: 13px;
+}
+QFrame#sidebar {
+    background-color: #202C33;
+    border-right: 1px solid #2A3942;
+}
+QPushButton#navButton {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 10px 16px;
+    color: #E9EDEF;
+    border-radius: 8px;
+    font-weight: 500;
+}
+QPushButton#navButton:hover {
+    background-color: rgba(0,168,132,0.2);
+    color: #00A884;
+}
+QPushButton#navButton:checked {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #00A884, stop:1 #017561);
+    color: white;
+}
+QPushButton {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #00A884, stop:1 #017561);
+    color: white;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 600;
+    border: none;
+}
+QPushButton:hover {
+    background: #017561;
+}
+QPushButton:disabled {
+    background-color: #2A3942;
+    color: #8696A0;
+}
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox {
+    background-color: #202C33;
+    border: 1px solid #2A3942;
+    border-radius: 6px;
+    padding: 6px;
+    color: #E9EDEF;
+}
+QLabel { color: #E9EDEF; font-weight: 500; }
+QGroupBox {
+    background-color: #202C33;
+    border: 1px solid #2A3942;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 8px;
+}
+QProgressBar {
+    background-color: #2A3942;
+    border: 1px solid #2A3942;
+    border-radius: 8px;
+    text-align: center;
+    color: #E9EDEF;
+}
+QProgressBar::chunk {
+    background: qlineargradient(x1:0,y1:0,x2:1,y2:0,
+                                stop:0 #00A884, stop:1 #017561);
+    border-radius: 8px;
+}
+QTextEdit#logBox {
+    background-color: #202C33;
+    border: 1px solid #2A3942;
+    border-radius: 8px;
+    color: #E9EDEF;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+}
+QFrame#titleBar {
+    border-radius: 6px;
+    background: transparent;
+    /* background-color: #F5F5F5;
+    border-bottom: 1px solid #D1D5DB; */
+}
+QPushButton#titleButton {
+    background: transparent;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+}
+QPushButton#titleButton:hover { background-color: rgba(255,255,255,0.05); }
+QPushButton#titleButton:pressed { background-color: rgba(255,255,255,0.1); }
+QPushButton#titleButton[text="×"]:hover {
+    background-color: #E74C3C;
+    color: white;
+}
+/* Títulos de los grupos */
+QGroupBox::title {
+    color: #00A884;             /* verde brillante de WhatsApp Dark */
+    font-weight: 600;
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+     padding-top: 7px; 
+     padding-left: 10px;
+}
+QGroupBox {
+    margin-top: 5px;       /* agrega espacio entre borde y título */
+}
+
+/* === Checkboxes === */
+QCheckBox {
+    color: #E9EDEF;                    /* texto claro */
+    font-weight: 500;
+    spacing: 6px;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid #00A884;         /* borde verde brillante */
+    background: #202C33;               /* gris oscuro del panel */
+}
+QCheckBox::indicator:checked {
+    background-color: #25D366;
+    border: 1px solid #128C7E;
+    border-radius: 3px;
+    color: white; 
+}
